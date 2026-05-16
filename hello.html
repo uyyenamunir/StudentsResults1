@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Page - Student Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Student Result</h1>
+    
+    <!-- Welcome message yahan show hoga -->
+    <div id="welcomeMessage" style="text-align: center; min-height: 80px;"></div>
+    
+    <!-- BUTTONS ADDED HERE - Grade ka option ab yahan hai -->
+    <div style="text-align: center; margin: 20px; padding: 15px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        <h3 style="color: white; margin-top: 0;">🔘 Student Management Options</h3>
+        
+        <!-- GRADE MESSAGE BUTTON - YEH GRADE KA OPTION HAI -->
+        <button onclick="showGradeMessage()" style="background: #FF9800; color: white; padding: 10px 20px; margin: 5px; border: none; cursor: pointer; border-radius: 5px; font-size: 16px; transition: transform 0.2s;">
+            📝 Grade Message (A, B, C, F)
+        </button>
+        
+        <!-- SEARCH STUDENT BUTTON -->
+        <button onclick="searchStudent()" style="background: #2196F3; color: white; padding: 10px 20px; margin: 5px; border: none; cursor: pointer; border-radius: 5px; font-size: 16px; transition: transform 0.2s;">
+            🔍 Search Student
+        </button>
+        
+        <!-- SHOW ALL STUDENTS BUTTON -->
+        <button onclick="showAllStudents()" style="background: #4CAF50; color: white; padding: 10px 20px; margin: 5px; border: none; cursor: pointer; border-radius: 5px; font-size: 16px; transition: transform 0.2s;">
+            📋 Show All Students
+        </button>
+        
+        <!-- CLICK COUNTER BUTTON -->
+        <button onclick="countClicks()" style="background: #9C27B0; color: white; padding: 10px 20px; margin: 5px; border: none; cursor: pointer; border-radius: 5px; font-size: 16px; transition: transform 0.2s;">
+            🔢 Click Counter
+        </button>
+        
+        <!-- RESET HIGHLIGHTS BUTTON -->
+        <button onclick="resetHighlights()" style="background: #607D8B; color: white; padding: 10px 20px; margin: 5px; border: none; cursor: pointer; border-radius: 5px; font-size: 16px; transition: transform 0.2s;">
+            🔄 Reset Highlights
+        </button>
+        
+        <!-- STATISTICS BUTTON -->
+        <button onclick="showStatistics()" style="background: #E91E63; color: white; padding: 10px 20px; margin: 5px; border: none; cursor: pointer; border-radius: 5px; font-size: 16px; transition: transform 0.2s;">
+            📊 Statistics
+        </button>
+    </div>
+    
+    <div style="text-align: center;">
+        <img src="image.jpg" alt="Image" width="300" height="200" onerror="this.src='https://via.placeholder.com/300x200?text=Classroom+Photo'">
+        <p><em>Classroom Photo</em></p>
+    </div>
+    
+    <table border="3" style="border-color: #13BABA; width: 100%; border-collapse: collapse;" cellpadding="8" cellspacing="0">
+        <caption><strong>Spring 2024 Grades</strong></caption>
+        <thead bgcolor="#f2f2f2">
+            <tr>
+                <th>Name</th>
+                <th>Subject</th>
+                <th>Grade</th>
+                <th>Attendance (%)</th>
+                <th>Remarks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Eman</td>
+                <td>English</td>
+                <td bgcolor="#90EE90">A</td>
+                <td>95%</td>
+                <td>Pass</td>
+            </tr>
+            <tr>
+                <td>Kashaf</td>
+                <td>Computer</td>
+                <td bgcolor="#FFD700">B</td>
+                <td>80%</td>
+                <td>Pass</td>
+            </tr>
+            <tr>
+                <td>Uyyena</td>
+                <td>Mathematics</td>
+                <td bgcolor="#90EE90">A</td>
+                <td>100%</td>
+                <td>Pass</td>
+            </tr>
+            <tr>
+                <td>Areeba</td>
+                <td>Urdu</td>
+                <td bgcolor="#BA6613">B-</td>
+                <td>75%</td>
+                <td>Pass</td>
+            </tr>
+            <tr>
+                <td>Sundas</td>
+                <td>Physics</td>
+                <td bgcolor="#BA1313">F</td>
+                <td>40%</td>
+                <td>Fail</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <!-- Fixed: collspan to colspan and corrected total -->
+                <td colspan="5" align="center" style="background: #333; color: white; padding: 10px;">
+                    <strong>Total Students: 5</strong> | Pass: 4 | Fail: 1
+                </td>
+            </tr>
+        </tfoot>
+    </table>
+    
+    <!-- JavaScript file link -->
+    <script src="script.js"></script>
+</body>
+</html>

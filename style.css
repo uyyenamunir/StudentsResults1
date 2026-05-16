@@ -1,0 +1,91 @@
+/* Basic CSS for Student Result Page */
+
+/* 1. Style the entire page background */
+body {
+    background-color: #e0e0e0;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 0;
+}
+
+/* 2. Style the main heading */
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* 3. Style the image container */
+div {
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* 4. Style the image */
+img {
+    border: 3px solid #13BABA;
+    border-radius: 10px;
+}
+
+/* 5. Style the image caption */
+p em {
+    color: #666;
+    font-style: italic;
+}
+
+/* 6. Style the table */
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+}
+
+/* 7. Style table header cells */
+th {
+    background-color: #f2f2f2;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+}
+
+/* 8. Style table data cells */
+td {
+    padding: 10px;
+    text-align: left;
+}
+
+/* 9. Style the table caption */
+caption {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #13BABA;
+}
+
+/* 10. Style the table footer */
+tfoot td {
+    background-color: #333;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+}
+
+/* 11. Add hover effect on table rows */
+tbody tr:hover {
+    background-color: #e0e0e0;
+}
+
+/* 12. Make the table responsive on small screens */
+@media (max-width: 768px) {
+    table {
+        font-size: 12px;
+    }
+    
+    th, td {
+        padding: 6px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+}
